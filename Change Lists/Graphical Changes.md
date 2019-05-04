@@ -23,7 +23,7 @@ Again, you can thank Insolence for this, not me.
 
 ### Dynamic RTT shadow angles
 ---
-<img src="https://developer.valvesoftware.com/w/images/6/67/Dynamic_rtt.jpg" width="512" align=center />
+<img src="https://developer.valvesoftware.com/w/images/6/67/Dynamic_rtt.jpg" width="448" align=middle />
 
 Mapbase uses [Saul Rennison's dynamic RTT shadow angles from the VDC](https://developer.valvesoftware.com/wiki/Dynamic_RTT_shadow_angles_in_Source_2007), based directly on [Insolence commits](https://github.com/95Navigator/insolence-2013/commit/410bcbcc1d5d413bd7a19875b200d30134030aa3). Dynamic RTT shadows angles are off by default and must be enabled through an input/keyvalue in shadow_control, an option which Insolence seems to have added themselves.
 
