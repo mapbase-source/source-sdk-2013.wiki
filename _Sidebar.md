@@ -1,6 +1,6 @@
-* [**Home**](https://github.com/mapbase-source/source-sdk-2013/wiki)
+* [**Home**](Home)
 ***
-* [**Entity List**](https://github.com/mapbase-source/source-sdk-2013/wiki/Entity-List)
+* [**Entity List**](Entity-List)
 * [**Something else important**]()
 ***
 * **Something Index**
