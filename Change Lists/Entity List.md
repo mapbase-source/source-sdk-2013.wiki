@@ -19,7 +19,7 @@ Remember: **I/O/KV** stands for **Inputs, Outputs, KeyValues**.
 There is most likely some information missing or miscellaneous stuff left out, but this should be the most comprehensive list available.
 
 | Entity Name		            |	Status		| Summary		|
-| :------------- 	            |----------------------------------:| :-----		|
+| :------------- 	            |:-------------:| :-----		|
 | ai_ally_manager	            | <!---Stock--> :heavy_minus_sign:			| 	    		|
 | ai_battle_line             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | ai_changehintgroup            | <!---Obsolete--> :o2:		| Deprecated by "SetHintGroup" input and point_entity_finder/point_advanced_finder with filter_activator_keyfield.  			|
