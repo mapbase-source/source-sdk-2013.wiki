@@ -339,7 +339,7 @@ There is most likely some information missing or miscellaneous stuff left out, b
 | npc_advisor             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | npc_alyx             	| <!---Changed--> :twisted_rightwards_arrows:			| Inherits all companion changes, see npc_citizen.  			|
 | npc_antlion             	| <!---Changed--> :twisted_rightwards_arrows:			| Dynamic interactions restored (set by mapper), new global state for disabling soldier insta-kill, attempted better bugbait support for workers   			|
-| npc_antlion_grub             	| <!---Changed--> :twisted_rightwards_arrows:			| Now allows a damage filter which can control whether this entity is allowed to be squashed.  			|
+| npc_antlion_grub             	| <!---Changed--> :twisted_rightwards_arrows:			| Now allows a damage filter which can control whether this grub is allowed to be squashed.  			|
 | npc_antlion_template_maker             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | npc_antlionguard             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | npc_apcdriver             	| <!---Stock--> :heavy_minus_sign:			|   			|
