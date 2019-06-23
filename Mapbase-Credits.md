@@ -24,8 +24,29 @@ Most of the projected texture and shader changes were gleaned from the Insolence
 * **OzxyBox**
 ***
 ## Alpha Testing Team
-* ****
-* ****
-* ****
-* ****
-* ****
+* **JanKaszanka**
+* **Jmp**
+* **Salamancer**
+* **ThatsRidonkulous**
+* **matt71490**
+* **Warkin Volselli**
+* **XBLAH**
+* **krassell**
+* **1upD**
+* **alex_mmc**
+* **Niker107**
+* **WALLe PL**
+***
+## Code Review Team
+* **Rara**
+* **1upD**
+* **OzxyBox**
+* **CrAzY**
+***
+## Special Thanks
+### krassell
+krassell's insight and suggestions helped shape Mapbase into what it is today. His feedback and advisory prevented many terrible things from happening and introduced the ideas for many of Mapbase's logic entities. He was also one of the first contributors.
+### Source Modding Community
+I met a lot of people on SMC that greatly helped with and influenced Mapbase. SMC also allowed it to have a dedicated mod channel.
+***
+Custom intro provided by ThatsRidonkulous.
