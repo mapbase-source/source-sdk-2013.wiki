@@ -349,7 +349,7 @@ There is most likely some information missing or miscellaneous stuff left out, b
 | npc_antlionguard             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | npc_apcdriver             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | npc_barnacle             	| <!---Changed--> :twisted_rightwards_arrows:			| Episodic inputs ported to HL2 DLL,  			|
-| npc_barney             	| <!---Changed--> :twisted_rightwards_arrows:			| Custom model support added, affected by all companion changes detailed in npc_ciitzen.  			|
+| npc_barney             	| <!---Changed--> :twisted_rightwards_arrows:			| Custom model support added, affected by all companion changes detailed in npc_citizen.  			|
 | npc_blob             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | npc_breen             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | npc_bullseye             	| <!---Stock--> :heavy_minus_sign:			|   			|
