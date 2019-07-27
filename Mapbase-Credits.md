@@ -1,6 +1,4 @@
-## Blixibon
-Blixibon is the original creator of this mod. Most of the work and ideas found in Mapbase are from him.
-
+Mapbase was originally created by **Blixibon** and almost all work, ideas, and direction involved with Mapbase were created or implemented by this person. (he's also the one writing these credits)
 
 ***
 ## Open-source work used in Mapbase
@@ -11,8 +9,11 @@ A few of the pull requests have been incorporated into Mapbase.
 ### [Insolence](https://github.com/95Navigator/insolence-2013), [G-String](https://github.com/Biohazard90/g-string_2013), [Source++](https://github.com/Joshua-Ashton/Source-PlusPlus), [City 17: Episode One](https://github.com/KyleGospo/City-17-Episode-One-Source)
 Most of the projected texture and shader changes originated from these projects, either directly taken from their own repos or indirectly taken through Insolence's repository.
 ### [Half-Life 2: Downfall](https://github.com/DownFall-Team/DownFall)
+Mapbase uses radial fog from the Downfall repo.
 ### [MapLabs](https://github.com/Sir-Tokialot/smc-map-lab)
+Mapbase *kinda* uses work from the MapLabs repo, but that work can also be found on the VDC and most of it was altered to fit our needs.
 ### [Half-Life 2: Community Edition](https://gitlab.com/RaraCerberus/HL2CE)
+Mapbase uses DKY's vortigaunt fix.
 
 ***
 ## Contributors
@@ -45,6 +46,8 @@ Most of the projected texture and shader changes originated from these projects,
 ## Special Thanks
 ### krassell
 krassell's insight and suggestions helped shape Mapbase into what it is today. His feedback and advisory prevented many terrible things from happening and introduced the ideas for many of Mapbase's logic entities. He was also one of the first contributors.
+### 1upD
+1upD is a big part of why Mapbase's repo is as elaborate as it is. He helped with getting the repo set up, making it easy to merge with existing Source 2013 forks, etc.
 ### Source Modding Community
 I met a lot of people on SMC that greatly helped with and influenced Mapbase. SMC also allowed it to have a dedicated mod channel.
 ***
