@@ -1,3 +1,7 @@
+Mapbase uses public work from several different sources and has formed a small team of contributors. All repos/teams with work being used in Mapbase and everyone who has contributed to Mapbase in the past are listed on this page.
+***
+
+### Blixibon
 Mapbase was originally created by **Blixibon** and almost all work, ideas, and direction involved with Mapbase were created or implemented by this person. (he's also the one writing these credits)
 
 ***
