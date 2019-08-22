@@ -27,7 +27,7 @@ Mapbase uses DKY's vortigaunt fix.
 * **95Navigator**
 * **OzxyBox**
 ***
-## Alpha Testing Team
+## Closed Testing Participants
 * **JanKaszanka**
 * **Jmp**
 * **Salamancer**
@@ -41,7 +41,7 @@ Mapbase uses DKY's vortigaunt fix.
 * **Niker107**
 * **WALLe PL**
 ***
-## Code Review Team
+## Code Reviewers
 * **Rara**
 * **1upD**
 * **OzxyBox**
