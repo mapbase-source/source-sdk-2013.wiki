@@ -2,6 +2,8 @@ This is the wiki for the Mapbase mod for Source 2013. It is based in what will e
 
 Right now, the repo this wiki belongs to is a blank fork of Source 2013. It is not Mapbase yet, but it will be.
 
+* [**Frequently Asked Questions (FAQ)**](https://github.com/mapbase-source/source-sdk-2013/wiki/Frequently-Asked-Questions-(FAQ))
+
 Articles:
 ---
 * [**Setting up Mapbase**](Setting-up-Mapbase) - Instructions for installing Mapbase.
@@ -9,9 +11,11 @@ Articles:
 * [**Credits**](Mapbase-Credits) - Credits for the Mapbase project as a whole.
 ---
 * [**Base Entity**](Base-Entity) - Changes to `CBaseEntity`, the class all entities derive from.
+* [**Filters**](Filters) - A list of new filters and changes to filters, e.g. `filter_activator_context`.
 ---
 * [**I/O System Changes**](I-O-System-Changes) - An overview of how the system that handles inputs and outputs has changed.
 * [**Graphical Changes**](Graphical-Changes) - An overview of how the graphics have changed. Most changes are toggled.
+    * [**Projected textures**](Projected-textures) - An overview of projected textures.
 * [**Gameplay Changes**](Gameplay-Changes) - An overview of how the graphics have changed. Most changes are toggled.
 ---
 * [**Skyboxes**](Skyboxes)
