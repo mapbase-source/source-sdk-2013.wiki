@@ -1,6 +1,4 @@
-This article is an overview for Mapbase's changes that alter the game's graphics and have a visible effect in-game. There aren't many of these changes, and they're usually just bug fixes or general quality-of-life improvements.
-
-While part of the point of Mapbase is to improve modding and mapping without changing too much of the game itself, there are a few exceptions listed on this page. Most of these changes are negligible and/or controlled by the mapper. *(although the shader changes are something to keep in mind)*
+This article is an overview for Mapbase's changes that alter the game's graphics and have a visible effect in-game. There aren't many of these changes, and they're usually just bug fixes or general quality-of-life improvements. *(although the shader changes are something to keep in mind)*
 
 ### Projected textures
 ---
