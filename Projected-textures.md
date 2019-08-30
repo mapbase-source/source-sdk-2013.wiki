@@ -38,3 +38,9 @@ Even though the vast majority of these changes come from other projects, Mapbase
 
 **Inputs**
 * **AlwaysDrawOn/Off** `<void>` - Toggles the "Always Draw" keyvalue.
+
+---
+
+## env_global_light
+
+TODO
