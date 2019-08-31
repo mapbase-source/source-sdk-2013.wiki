@@ -2,6 +2,8 @@ Shaders are special programs ran by the GPU. The Source SDK allows modders to mo
 
 Mapbase modifies the shaders in various ways, but these changes aren't meant to improve graphical quality as much as they're meant to fix bugs or "improve the mapping experience".
 
+(todo: talk about mods that have already changed shaders)
+
 Before we actually get into what these changes are, we need to talk about the caveat of modifying existing shaders:
 
 # The Shader Caveat (IMPORTANT)
