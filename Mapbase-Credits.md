@@ -1,4 +1,4 @@
-Mapbase uses public work from several different sources and has formed a small team of contributors. All repos/teams with work being used in Mapbase and everyone who has contributed to Mapbase in the past are listed on this page.
+Mapbase uses public work from several different sources and there are a few direct contributors. All repos/dev teams with work being used in Mapbase and everyone who has contributed to Mapbase in the past are listed on this page.
 ***
 
 ### Blixibon
