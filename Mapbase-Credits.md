@@ -54,5 +54,3 @@ krassell's insight and suggestions helped shape Mapbase into what it is today. H
 1upD is a big part of why Mapbase's repo is as elaborate as it is. He helped with getting the repo set up, making it easy to merge with existing Source 2013 forks, etc.
 ### Source Modding Community
 I met a lot of people on SMC that greatly helped with and influenced Mapbase. SMC also allowed it to have a dedicated mod channel.
-***
-Custom intro provided by ThatsRidonkulous.
