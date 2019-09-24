@@ -474,6 +474,7 @@ There is most likely some information missing or miscellaneous stuff left out, b
 | point_servercommand             	| <!---Changed--> :twisted_rightwards_arrows:			| Has a new icon in Hammer.  			|
 | point_spotlight             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | point_teleport             	| <!---Changed--> :twisted_rightwards_arrows:			| TeleportEntity and TeleportToCurrentPos inputs replicated from CS:GO.  			|
+| point_template             	| <!---Changed--> :twisted_rightwards_arrows:			| OutSpawnedEntity and ForceSpawnRandomTemplate.  			|
 | point_tesla             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | point_velocitysensor             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | point_viewcontrol             	| <!---Changed--> :twisted_rightwards_arrows:			| FOV options ported from Alien Swarm and some bug fixes controlled by a "New behavior" spawnflag to avoid breaking existing entities. (the spawnflag is on by default) 			|
