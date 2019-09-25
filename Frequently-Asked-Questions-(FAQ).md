@@ -13,3 +13,8 @@
 **Q: Will support for other games be added to Mapbase in the future? Can I use Mapbase in my mod/game that does not use the SDK's HL2 code?**
 
 **A:** Mapbase was designed to be used in Half-Life 2 mods running on Source 2013, but it was also designed to function in more than just Half-Life 2. People could port it to other games themselves, but there are currently no plans for officially implementing Mapbase on any other branch of Source.
+
+---
+**Q: Does Mapbase use content from leaks?**
+
+**A:** Mapbase will never use any content taken directly from Source-related leaks.
