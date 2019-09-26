@@ -530,7 +530,7 @@ There is most likely some information missing or miscellaneous stuff left out, b
 | trigger_multiple             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | trigger_once             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | trigger_physics_trap             	| <!---Stock--> :heavy_minus_sign:			|   			|
-| trigger_playermovement             	| <!---Stock--> :heavy_minus_sign:			|   			|
+| trigger_playermovement             	| <!---Changed--> :twisted_rightwards_arrows:			| Auto-walk and disable jump spawnflags added based on L4D spawnflags (replicated)  			|
 | trigger_proximity             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | trigger_push             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | trigger_remove             	| <!---Stock--> :heavy_minus_sign:			|   			|
