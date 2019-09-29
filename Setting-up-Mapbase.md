@@ -1,11 +1,11 @@
-First off, get the latest version by downloading (TODO). It should have three folders inside of a .zip archive. (TODO: WIZARD)
+First off, get the latest version by downloading (TODO). It should have three folders inside of a `.zip` archive.
 
 # Installing Mapbase
 
 "Installing" Mapbase is basically just like any other Source mod, except there's three folders instead of one. To install Mapbase, follow these instructions:
 
-* Get Source SDK Base 2013 Singleplayer and set the branch to `-upcoming` if you haven’t already.
-* Extract all 3 folders in the .zip archive downloaded earlier to your “SteamApps/sourcemods” directory.
+* Install Source SDK Base 2013 Singleplayer and set the branch to `-upcoming` if you haven’t already.
+* Extract `mapbase_episodic`, `mapbase_hl2`, and `mapbase_shared` from the .zip archive downloaded earlier to your “SteamApps/sourcemods” directory.
 * Restart Steam.
 
 You should now have “Mapbase - Episodic” and “Mapbase - HL2” in your Steam library. If not, make sure you're using the same drive Steam is installed on and ensure that you extracted the folders correctly. (e.g. "SteamApps/sourcemods/mapbae_shared")
@@ -14,12 +14,12 @@ If you have followed all instructions correctly, Mapbase should be fully playabl
 
 # Using Mapbase in Hammer
 
-Setting up Mapbase for Hammer is a bit more complicated. After installing Mapbase itself, you must have two things to use it with Hammer:
+Setting up Mapbase for Hammer is a bit more complicated. After installing Mapbase itself, you must have two things to use it with Hammer and other SDK tools:
 
 1. A custom game configuration. All that should be different from the original configurations are the FGD directory, the game directory, and the BSP directory.
 2. A shortcut to hammer.exe that has the `-game` launch parameter followed by the absolute path to your Mapbase sourcemod. (e.g. `hammer.exe -game "C:\Program Files (x86)\Steam\SteamApps\sourcemods\mapbase_episodic"`)
 
-The FGDs are located in `mapbase_shared/shared_misc/bin`. You should only have to include `halflife2.fgd`.
+The FGDs are located in `mapbase_shared/shared_misc/bin`. You should only have to include `halflife2.fgd`. Do not include `base.fgd`.
 
 The game and BSP directories depend on whether you want to map for Episodic or HL2. Episodic is based on EP1/EP2 and HL2 is based on the original HL2. Episodic contains newer features and entities introduced in Episode One and Two, meaning you probably want to use Episodic. Since Source 2013 comes with Episodic content automatically, you nor your players should need to have either episode installed to use Mapbase's episodic version.
 
@@ -27,9 +27,6 @@ Depending on which version you'll be using, the game directory should be either 
 
 Once you’ve set up your new configuration(s), select your configuration of choice and restart Hammer. You should be good to go at that point.
 
-These are the game configurations I use for both versions of Mapbase respectively:
-
-Once you’ve set up your new configuration(s), select your configuration of choice and restart Hammer. You should be good to go at that point.
 These are the game configurations I use for both versions of Mapbase respectively:
 
         "Mapbase - Episodic"
