@@ -1,4 +1,4 @@
-First off, get the latest version by downloading (TODO). It should have three folders inside of a `.zip` archive.
+First off, get the latest version by downloading [https://www.moddb.com/mods/mapbase/downloads/mapbase-release-build](the latest build). It should have three folders inside of a `.zip` archive.
 
 # Installing Mapbase
 
@@ -8,7 +8,7 @@ First off, get the latest version by downloading (TODO). It should have three fo
 * Extract `mapbase_episodic`, `mapbase_hl2`, and `mapbase_shared` from the .zip archive downloaded earlier to your “SteamApps/sourcemods” directory.
 * Restart Steam.
 
-You should now have “Mapbase - Episodic” and “Mapbase - HL2” in your Steam library. If not, make sure you're using the same drive Steam is installed on and ensure that you extracted the folders correctly. (e.g. "SteamApps/sourcemods/mapbae_shared")
+You should now have “Mapbase - Episodic” and “Mapbase - HL2” in your Steam library. If not, make sure you're using the same drive Steam is installed on and ensure that you extracted the folders correctly. (e.g. "SteamApps/sourcemods/mapbase_shared")
 
 If you have followed all instructions correctly, Mapbase should be fully playable at this point. `mapbase_episodic` is for the HL2 episodes, `mapbase_hl2` is for the original HL2, and `mapbase_shared` just contains miscellaneous content not unique to Half-Life 2.
 
