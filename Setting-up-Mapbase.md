@@ -1,4 +1,4 @@
-First off, get the latest version by downloading [https://www.moddb.com/mods/mapbase/downloads/mapbase-release-build](the latest build). It should have three folders inside of a `.zip` archive.
+First off, get the latest version by downloading [the latest build](https://www.moddb.com/mods/mapbase/downloads/mapbase-release-build). It should have three folders inside of a `.zip` archive.
 
 # Installing Mapbase
 
