@@ -1,6 +1,4 @@
-This is the wiki for the Mapbase mod for Source 2013. It is based in what will eventually be our public GitHub repository.
-
-Right now, the repo this wiki belongs to is a blank fork of Source 2013. It is not Mapbase yet, but it will be.
+This is the wiki for the Mapbase mod for Source 2013. It is based in our public GitHub repository.
 
 This wiki is mostly being written by Blixibon (the creator of Mapbase) and any sentences written in first-person (e.g. "I added this") usually refer to him.
 
