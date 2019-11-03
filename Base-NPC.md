@@ -1,3 +1,9 @@
+<p align="center">
+<img src="https://i.imgur.com/1Ftv0DG.png" width="512"/>
+</p>
+
+***
+
 This page lists changes to `CAI_BaseNPC`, which every NPC derives from. This means every NPC in the game technically possesses these changes, although some changes might only be relevant to a specific group of them.
 
 Some I/O were ported from other games or were already possible through other, more complicated means (e.g. keyvalues changed with AddOutput).
