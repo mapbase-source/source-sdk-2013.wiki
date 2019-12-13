@@ -5,6 +5,7 @@ This wiki is mostly being written by Blixibon (the creator of Mapbase) and any s
 * [**Introduction to Mapbase**](Introduction-to-Mapbase)
 * [**Frequently Asked Questions (FAQ)**](Frequently-Asked-Questions-(FAQ))
 * [**Setting up Mapbase**](Setting-up-Mapbase) - Instructions for installing Mapbase.
+* [**Modding with Mapbase**](Modding-with-Mapbase) - Details about creating a mod with/putting a mod on Mapbase.
 * [**Credits**](Mapbase-Credits) - Credits for the Mapbase project as a whole.
 
 Documentation
