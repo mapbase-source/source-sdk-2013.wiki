@@ -1,7 +1,14 @@
 * [**Home**](Home)
 ***
+* [**Introduction to Mapbase**](Introduction-to-Mapbase)
+* [**Frequently Asked Questions (FAQ)**](Frequently-Asked-Questions-(FAQ))
+* [**Credits**](Mapbase-Credits)
+***
 * [**Entity List**](Entity-List)
-* [**Something else important**]()
+   * [**Base Entity changes**](Base-Entity)
+   * [**Base NPC changes**](Base-NPC)
+* [**Graphical Changes**](Graphical-Changes)
+* [**Gameplay Changes**](Gameplay-Changes)
 ***
 * **Something Index**
    * Something special
