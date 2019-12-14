@@ -16,8 +16,6 @@ Both support looking through the entity list, but they didn't have auto-completi
 
 ## ent_create, npc_create, etc.
 
-**Not implemented in public build; v1.2 change**
-
 `ent_create` is an existing command that could create an entity where a player is looking. `npc_create` is a similar existing command that could create a NPC where the player is looking, using a hull check to make sure the NPC could fit in the position.
 
 Mapbase adds auto-completion to both commands, searching through the entity factory list and allowing the commands to auto-complete based on spawnable entity classes. (todo: make npc_create only show entities prefixed with `npc_`)
@@ -25,8 +23,6 @@ Mapbase adds auto-completion to both commands, searching through the entity fact
 `npc_create_aimed` is an existing command identical to `npc_create`, except it spawns the NPC facing away from the player that spawned it. Mapbase also adds `ent_create_aimed`, a new command equivalent to `npc_create_aimed`, except for `ent_create`. Both commands use the same auto-completion changes mentioned above.
 
 ## npc_select, etc.
-
-**Not implemented in public build; v1.2 change**
 
 `npc_select` is an existing command that lets NPCs get "selected" for debugging purposes, such as to make them perform special actions or print additional information to the console.
 
