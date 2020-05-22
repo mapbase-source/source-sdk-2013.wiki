@@ -120,7 +120,7 @@ The base class shared all NPCs derive from.
 
 ***
 
-**Hooks**
+#### Hooks
 
 |	Signature	|	Description	|
 |:------------- | :-----|
