@@ -210,7 +210,7 @@ function SetPlayerHealthToAllOfNPC()
 	local health = 0
 
 	local wyatt = null
-	while((wyatt = Entities.FindByName(wyatt,"wyatt")) != null)
+	while ( (wyatt = Entities.FindByName(wyatt,"wyatt")) != null )
 	{
 		health += wyatt.GetHealth()
 	}
