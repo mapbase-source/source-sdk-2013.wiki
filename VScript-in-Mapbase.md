@@ -50,6 +50,7 @@ For more information on VScript itself, [click here](https://developer.valvesoft
       * [CScriptKeyValues](VScript-in-Mapbase#CScriptKeyValues)
       * [CTakeDamageInfo](VScript-in-Mapbase#CTakeDamageInfo)
       * [CGameTrace](VScript-in-Mapbase#CGameTrace)
+      * [CFireBulletsInfo](VScript-in-Mapbase#CFireBulletsInfo)
       * [AI_EnemyInfo_t](VScript-in-Mapbase#AI_EnemyInfo_t)
       * [CAI_Expresser](VScript-in-Mapbase#CAI_Expresser)
       * [CFourWheelVehiclePhysics](VScript-in-Mapbase#CFourWheelVehiclePhysics)
@@ -521,6 +522,42 @@ Handle for accessing trace_t info.
 | *bool* AllSolid()| Returns whether the trace is completely within a solid.   |
 | *bool* StartSolid()| Returns whether the trace started within a solid.   |
 | *void* Destroy()| Deletes this instance. Important for preventing memory leaks.   |
+
+***
+
+### CFireBulletsInfo
+Handle for accessing FireBulletsInfo_t info.
+
+|	Signature	|	Description	|
+|:------------- | :-----|
+| *int* GetShots()| Gets the number of shots which should be fired.   |
+| *void* SetShots(*int* value)| Gets the number of shots which should be fired.   |
+| *Vector* GetSource()| Gets the source of the bullets.   |
+| *void* SetSource(*Vector* value)| Sets the source of the bullets.   |
+| *Vector* GetDirShooting()| Gets the direction of the bullets.   |
+| *void* SetDirShooting(*Vector* value)| Sets the direction of the bullets.   |
+| *Vector* GetSpread()| Gets the spread of the bullets.   |
+| *void* SetSpread(*Vector* value)| Sets the spread of the bullets.   |
+| *float* GetDistance()| Gets the distance the bullets should travel.   |
+| *void* SetDistance(*float* value)| Sets the distance the bullets should travel.   |
+| *int* GetAmmoType()| Gets the ammo type the bullets should use.   |
+| *void* SetAmmoType(*int* value)| Sets the ammo type the bullets should use.   |
+| *int* GetTracerFreq()| Gets the tracer frequency.   |
+| *void* SetTracerFreq(*int* value)| Sets the tracer frequency.   |
+| *float* GetDamage()| Gets the damage the bullets should deal. 0 = use ammo type.   |
+| *void* SetDamage(*float* value)| Sets the damage the bullets should deal. 0 = use ammo type.   |
+| *int* GetPlayerDamage()| Gets the damage the bullets should deal when hitting the player. 0 = use regular damage   |
+| *void* SetPlayerDamage(*int* value)| Sets the damage the bullets should deal when hitting the player. 0 = use regular damage   |
+| *int* GetFlags()| Gets the flags the bullets should use.   |
+| *void* SetFlags(*int* value)| Sets the flags the bullets should use.   |
+| *float* GetDamageForceScale()| Gets the scale of the damage force applied by the bullets   |
+| *void* SetDamageForceScale(*float* value)| Sets the scale of the damage force applied by the bullets.   |
+| *CBaseEntity* GetAttacker()| Gets the entity considered to be the one who fired the bullets.   |
+| *void* SetAttacker(*CBaseEntity* value)| Sets the entity considered to be the one who fired the bullets.   |
+| *CBaseEntity* GetAdditionalIgnoreEnt()| Gets the optional entity which the bullets should ignore.   |
+| *void* SetAdditionalIgnoreEnt(*CBaseEntity* value)| Sets the optional entity which the bullets should ignore.   |
+| *bool* GetPrimaryAttack()| Gets whether the bullets came from a primary attack.   |
+| *void* SetPrimaryAttack(*bool* value)| Sets whether the bullets came from a primary attack.   |
 
 ***
 
