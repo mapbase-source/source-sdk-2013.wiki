@@ -79,8 +79,13 @@ Some features from Valve's games are not available in Mapbase's implementation o
       * `Entities`
       * `Convars`
       * `NetProps`
-* `SetAngles` now takes a `Vector` instead of a separate pitch, yaw, and roll, similar to `SetOrigin`.
+* `script_debug` is not supported.
 * In the source code, the following `IScriptVM` functions are currently unsupported: `ConnectDebugger`, `DisconnectDebugger`, `AddSearchPath`, `Frame`, `DumpState`, `SetOutputCallback`, `SetErrorCallback`
+
+The following differences are intentional:
+
+* `SetAngles` now takes a `Vector` instead of a separate pitch, yaw, and roll, similar to `SetOrigin`.
+* `EntFire` can now take an optional caller at the end and `EntFireByHandle` no longer requires all parameters.
 
 # Tutorials
 
@@ -109,13 +114,22 @@ These are functions that can be accessed globally and without a class.
 
 |	Signature	|	Description	|
 |:------------- | :-----|
-| *handle* SpawnEntityFromKeyValues(string *className*, handle *keyValues*)| Spawns an entity with the keyvalues in a CScriptKeyValues handle.   |
 | *handle* GameOver(string *message*, float *delay*, float *fadeTime*, float *loadTime*, int *r*, int *g*, int *b*)| Ends the game and reloads the last save.   |
 | *bool* MegaPhyscannonActive()| Checks if supercharged gravity gun mode is enabled.   |
 | *void* printc(string *text*)| Version of print() which takes a color before the message.   |
 | *void* printcl(string *text*)| Version of printl() which takes a color before the message.   |
 
 ***
+
+### Entities
+These global functions are related to entities.
+
+|	Signature	|	Description	|
+|:------------- | :-----|
+| *handle* SpawnEntityFromKeyValues(*string* className, *handle* keyValues)| Spawns an entity with the keyvalues in a CScriptKeyValues handle.   |
+| *void* EntitiesInBox(*handle* table, *int* listMax, *Vector* hullMin, *Vector* hullMax, *int* iMask)| Gets all entities which are within a worldspace box.   |
+| *void* EntitiesAtPoint(*handle* table, *int* listMax, *Vector* point, *int* iMask)| Gets all entities which are intersecting a point in space.   |
+| *void* EntitiesInSphere(*handle* table, *int* listMax, *Vector* center, *float* radius, *int* iMask)| Gets all entities which are within a sphere.   |
 
 ### Math
 These global functions are related to math or math-related classes.
@@ -485,10 +499,12 @@ All-purpose Mapbase system primarily used for map-specific files. Can be accesse
 
 |	Signature	|	Description	|
 |:------------- | :-----|
-| *void* AddManifestFile(string *fileName*)| Loads a manifest file.   |
-| *void* LoadSoundscriptFile(string *fileName*)| Loads a custom soundscript file.   |
-| *void* LoadTalkerFile(string *fileName*)| Loads a custom talker file.   |
-| *void* LoadActbusyFile(string *fileName*)| Loads a custom actbusy file.   |
+| *void* AddManifestFile(*string* fileName)| Loads a manifest file.   |
+| *void* LoadSoundscriptFile(*string* fileName)| Loads a custom soundscript file.   |
+| *void* LoadTalkerFile(*string* fileName)| Loads a custom talker file.   |
+| *void* LoadActbusyFile(*string* fileName)| Loads a custom actbusy file.   |
+| *string* GetModName()| Gets the name of the mod. This is the name which shows up on Steam, RPC, etc.   |
+| *bool* IsCoreMapbase()| Indicates whether this is one of the original Mapbase mods or just a separate mod using its code.   |
 
 ***
 
