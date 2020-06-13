@@ -23,6 +23,7 @@ Mapbase uses DKY's vortigaunt fix.
 ## Contributors
 * **krassell**
 * **1upD**
+* **reductor**
 * **Rara**
 * **95Navigator**
 * **OzxyBox**
@@ -53,5 +54,7 @@ Mapbase uses DKY's vortigaunt fix.
 krassell's insight and suggestions helped shape Mapbase into what it is today. His feedback and advisory prevented many terrible things from happening and introduced the ideas for many of Mapbase's logic entities. He was also one of the first contributors.
 ### 1upD
 1upD is a big part of why Mapbase's repo is as elaborate as it is. He helped with getting the repo set up, making it easy to merge with existing Source 2013 forks, etc.
+### reductor
+reductor created a custom implementation of VScript in Source 2013 for Mapbase, which is something that many have tried and failed to do for years across many different projects. Mapbase probably never would've gotten VScript without his work.
 ### Source Modding Community
 I met a lot of people on SMC that greatly helped with and influenced Mapbase. SMC also allowed it to have a dedicated mod channel.
