@@ -10,6 +10,8 @@
 * [**Graphical Changes**](Graphical-Changes)
 * [**Gameplay Changes**](Gameplay-Changes)
 ***
+* [**VScript**](VScript-in-Mapbase)
+***
 * **Something Index**
    * Something special
    * Something else
