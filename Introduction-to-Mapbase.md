@@ -8,6 +8,7 @@ Here is a small list of some of the overall features Mapbase introduces:
 * **Hundreds of new Inputs, Outputs, and KeyValues added to existing entities**
 * **Heavily revised and reworked FGDs**
 * [**Special custom shaders with various subtle improvements**](Graphical-Changes) *(including projected texture fixes and radial fog originating from the Alien Swarm SDK)*
+* [**A custom implementation of VScript for Source 2013**](VScript-in-Mapbase)
 * [**Optional gameplay features**](Gameplay-Changes) *(NPCs capable of using more weapons, etc.)*
 * **New dev textures** *(both new colors and new types of textures)*
 * **Map-specific files** *(for those not using their own mod)*
