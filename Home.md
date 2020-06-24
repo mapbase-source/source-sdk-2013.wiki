@@ -22,6 +22,7 @@ Documentation
 * [**Filters**](Filters) - A list of new filters and changes to filters, e.g. `filter_activator_context`.
 ---
 * [**Map Compilers**](Map-Compilers) - An article which describes Mapbase's custom compile tools and how Mapbase maps should be compiled.
+* [**Debug Commands**](Debug Commands) - Mapbase's debug commands.
 ---
 * [**I/O System Changes**](I-O-System-Changes) - An overview of how the system that handles inputs and outputs has changed.
 * [**Graphical Changes**](Graphical-Changes) - An overview of how the graphics have changed. Most changes are toggled.
