@@ -145,7 +145,7 @@ There is most likely some information missing or miscellaneous stuff left out, b
 | filter_multi             	| <!---Affected--> :record_button:			| Uses all base filter changes detailed in filter_activator_class.  			|
 | filter_redirect_inflictor             	| <!---New--> :eight_spoked_asterisk:			| Redirects to a target filter with the damage inflictor as the activator instead of the attacker. Uses all base filter changes detailed in filter_activator_class.  			|
 | filter_redirect_owner             	| <!---New--> :eight_spoked_asterisk:			| Redirects to a target filter with the activator's owner entity as the activator instead of the original activator. Uses all base filter changes detailed in filter_activator_class.  			|
-| filter_script             	| <!---New--> :eight_spoked_asterisk:			| A filter which utilizes hooks in its entity scripts.  			|
+| [filter_script](Filters#filter_script)             	| <!---New--> :eight_spoked_asterisk:			| A filter which utilizes hooks in its entity scripts.  			|
 | func_areaportal             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | func_areaportal_oneway             	| <!---New--> :eight_spoked_asterisk:			| Variant of func_areaportal that only draws when viewed from one direction. Based on the VDC article of the same name.  			|
 | func_areaportalwindow             	| <!---Stock--> :heavy_minus_sign:			|   			|
