@@ -11,6 +11,7 @@
 * [**Gameplay Changes**](Gameplay-Changes)
 ***
 * [**VScript**](VScript-in-Mapbase)
+* [**Map-Specific Files**](Map-Specific-Scripts)
 ***
 * **Something Index**
    * Something special
