@@ -1,4 +1,6 @@
-This is the wiki for the Mapbase mod for Source 2013. It is based in our public GitHub repository. It's still a very, _very_ heavy work-in-progress and most pages are still incomplete or even outdated. For now, I recommend [joining our Discord server](https://discord.gg/nd8tXNg) and asking questions directly if you can't find what you're looking for on this wiki.
+This is the wiki for the Mapbase mod for Source 2013. It is based in our public GitHub repository. It's still a very, _very_ heavy work-in-progress and many pages are still incomplete or even outdated.
+
+If you can't find what you're looking for on this wiki, I recommend [joining our Discord server](https://discord.gg/nd8tXNg) and asking questions directly.
 
 This wiki is mostly being written by Blixibon (the creator of Mapbase) and any sentences written in first-person (e.g. "I added this") usually refer to him.
 
