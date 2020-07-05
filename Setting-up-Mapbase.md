@@ -4,7 +4,7 @@ First off, get the latest version by downloading [the latest build](https://www.
 
 "Installing" Mapbase is basically just like any other Source mod, except there's three folders instead of one. To install Mapbase, follow these instructions:
 
-* Install Source SDK Base 2013 Singleplayer and set the branch to `-upcoming` if you haven’t already.
+* Install Source SDK Base 2013 Singleplayer and set the branch to `upcoming` if you haven’t already.
 * Extract `mapbase_episodic`, `mapbase_hl2`, and `mapbase_shared` from the .zip archive downloaded earlier to your “SteamApps/sourcemods” directory.
 * Restart Steam.
 
