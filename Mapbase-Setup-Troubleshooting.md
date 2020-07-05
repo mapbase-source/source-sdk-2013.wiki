@@ -48,7 +48,7 @@ Some mods (e.g. Map Labs) may also have their own FGD which includes both `halfl
 * ### Maps refuse to compile!
 
 <p align="left">
-<img src="https://user-images.githubusercontent.com/19228257/86542299-37690980-beda-11ea-9aba-af7d931e635d.png" width="800"/>
+<img src="https://user-images.githubusercontent.com/19228257/86543044-c24d0280-bee0-11ea-90f2-806e3ad3746e.png" width="800"/>
 </p>
 
 Issues like this can happen for many reasons, but if you're setting up Mapbase and you encounter this issue the first time you try to compile a map, it's usually because you put the map compilers in the wrong place.
