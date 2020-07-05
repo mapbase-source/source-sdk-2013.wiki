@@ -12,7 +12,7 @@ Make sure Source SDK Base 2013 Singleplayer is running on the `upcoming` branch.
 
 * ### None of the Mapbase mods are appearing in Steam!
 
-Make sure you are placing the Mapbase mods inside of the `sourcemods` folder and the `sourcemods` folder is in the right place. (e.g. `Steam/SteamApps/sourcemods/mapbase_episodic` is a valid directory)
+Make sure you are placing the Mapbase mod folders inside of the `sourcemods` folder and the `sourcemods` folder is in the right place. For example, `Steam/SteamApps/sourcemods/mapbase_episodic` is a valid directory.
 
 Otherwise, this often has to do with whether you use multiple drives for storing Steam games; you may need your `sourcemods` folder to be located in the same directory as Source SDK Base 2013 Singleplayer.
 
@@ -23,7 +23,7 @@ Otherwise, this often has to do with whether you use multiple drives for storing
 
 ---
 
-* ### My grid has disappeared and my brushes, models, etc. are either wireframe or missing!
+* ### My grid has disappeared and my brushes, models, etc. are missing! (or in wireframe)
 
 <p align="left">
 <img src="https://user-images.githubusercontent.com/19228257/86537988-b3525a00-beb8-11ea-9c1b-c2f6d3d49b61.png" width="640"/>
