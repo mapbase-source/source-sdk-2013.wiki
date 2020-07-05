@@ -12,6 +12,8 @@ You should now have “Mapbase - Episodic” and “Mapbase - HL2” in your Ste
 
 If you have followed all instructions correctly, Mapbase should be fully playable at this point. `mapbase_episodic` is for the HL2 episodes, `mapbase_hl2` is for the original HL2, and `mapbase_shared` just contains miscellaneous content not unique to Half-Life 2.
 
+See [Mapbase Setup Troubleshooting](Mapbase-Setup-Troubleshooting#Installing-Mapbase) if you encounter issues installing Mapbase.
+
 # Using Mapbase in Hammer
 
 ### <img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="20"/><img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="20"/><img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="20"/> Setting up Mapbase for Hammer has two extra steps compared to setting up Hammer for other mods! <img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="20"/><img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="20"/><img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="20"/>
@@ -35,6 +37,8 @@ If you are only setting up for Mapbase itself and not a mod using Mapbase, the c
 Mapbase's default FGDs are located in `mapbase_shared/shared_misc/bin`. You should only have to include `halflife2.fgd`. **Do NOT** include `base.fgd`. Some derivative mods (e.g. Map Labs) may also have their own FGD which should be used instead.
 
 Once you’ve set up your new configuration(s), select your configuration of choice and restart Hammer. Once you've set up the shortcut and installed compatible compile tools, you should be good to go for mapping with Mapbase.
+
+See [Mapbase Setup Troubleshooting](Mapbase-Setup-Troubleshooting#Using-Mapbase-in-Hammer) if you encounter issues setting up Mapbase for Hammer.
 
 ### Raw configs
 
