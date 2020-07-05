@@ -85,3 +85,7 @@ These are the game configurations I use for both versions of Mapbase respectivel
                 "MaterialExcludeCount"        "0"
             }
         }
+
+## Troubleshooting
+
+**See [[Mapbase Setup Troubleshooting]].**
