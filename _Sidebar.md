@@ -1,6 +1,7 @@
 * [**Home**](Home)
 ***
 * [**Introduction to Mapbase**](Introduction-to-Mapbase)
+* [**Setting up Mapbase**](Setting-up-Mapbase)
 * [**Frequently Asked Questions (FAQ)**](Frequently-Asked-Questions-(FAQ))
 * [**Credits**](Mapbase-Credits)
 ***
