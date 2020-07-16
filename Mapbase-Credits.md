@@ -20,13 +20,23 @@ Mapbase uses DKY's vortigaunt fix.
 ***
 ## Contributors
 * **krassell**
+   * Critical advice and planning early into the project + various important early suggestions for expanding what's available to mappers
 * **1upD**
+   * Initial code and repository setup + Mapbase's merging methods + minor code fixes
 * **reductor**
+   * Custom VScript implementation (including custom VScript library and Squirrel integration)
 * **Rara**
+   * Custom item crate models + allowed use of HL2:CE repo for minor fixes
 * **95Navigator**
+   * Shader advice + allowed use of Insolence repo as a base for custom shaders and projected texture fixes
 * **OzxyBox**
+   * Viewmodel hands implementation
+* **CrAzY**
+   * `npc_vehicledriver` path points fix
 * **Avanate**
+   * `playvideo` fix
 * **z33ky**
+   * Linux-related fixes
 ***
 ## Pre-Release Testing Participants
 * **JanKaszanka**
