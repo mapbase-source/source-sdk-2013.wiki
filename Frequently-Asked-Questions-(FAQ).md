@@ -25,7 +25,7 @@
 
 **Q: Where do Tony Sergi's changes come from? Is it using leaked code?**
 
-**A:** Tony Sergi's changes were from the Source 2007 SDK on Steam. They're not in the Source 2013 SDK because Valve did not branch off of the Source 2007 SDK when they created the new codebase, so it did not contain Tony's changes by default.
+**A:** Tony Sergi's changes were from the Source 2007 SDK on Steam. They're not in the Source 2013 SDK because Valve did not branch off of the Source 2007 SDK when they created the new codebase, so it did not contain Tony's changes by default. They do not contain any leaked code.
 
 ---
 **Q: Why does Mapbase usually put everything in an update into one commit for every update instead of putting changes into individual commits?**
