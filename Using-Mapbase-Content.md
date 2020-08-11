@@ -24,8 +24,6 @@ In order to avoid confusion with code from Valve, code from contributors, and co
 //=============================================================================//
 ```
 
-**DISCLAIMER:** Mapbase's files are still a part of a modification of Valve's Source 1 SDK and continues to fall under Valve copyright and licenses.
-
 All code files from the original SDK and external code files borrowed from other sources will usually retain their original header.
 
 Users of Mapbase are advised to avoid using this header in their own files unless they plan to contribute them to Mapbase in the future. Please avoid modifying this header in any file which uses it.
