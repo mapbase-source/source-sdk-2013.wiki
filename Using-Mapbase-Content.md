@@ -1,6 +1,4 @@
-This page is a work in progress; It will cover how mods should credit Mapbase and its external content.
-
-The following text was originally made for the v5.0 `README` and has yet to be properly organized into a wiki article:
+This page is a work in progress; It will cover how mods should credit Mapbase and its external content. A lot of this hinges on Mapbase v5.0 content which will be released soon.
 
 ---
 
