@@ -1,4 +1,4 @@
-Mapbase uses public work from several different sources and there are a few direct contributors. All repos/dev teams with work being used in Mapbase and everyone who has contributed to Mapbase in the past are listed on this page.
+This is Mapbase's main credits page. A lit of all external work used in Mapbase can be found in the [README](https://github.com/mapbase-source/source-sdk-2013/blob/master/README).
 ***
 
 ### Blixibon
@@ -6,16 +6,11 @@ Mapbase was originally created by **Blixibon** and almost all work, ideas, and d
 
 ***
 ## Open-source work used in Mapbase
-### [Valve Developer Community](developer.valvesoftware.com)
-Mapbase uses many fix and improvement snippets found on the VDC, including [Saul Rennison's dynamic RTT shadow angles](https://developer.valvesoftware.com/wiki/Dynamic_RTT_shadow_angles_in_Source_2007).
-### [Pull requests from Valve's Source SDK 2013 GitHub repo](https://github.com/ValveSoftware/source-sdk-2013/pulls)
-A few of the pull requests have been incorporated into Mapbase.
-### [Insolence](https://github.com/95Navigator/insolence-2013), [G-String](https://github.com/Biohazard90/g-string_2013), [Source++](https://github.com/Joshua-Ashton/Source-PlusPlus), [City 17: Episode One](https://github.com/KyleGospo/City-17-Episode-One-Source)
-Most of the projected texture and shader changes originated from these projects, either directly taken from their own repos or indirectly taken through Insolence's repository.
-### [Half-Life 2: Downfall](https://github.com/DownFall-Team/DownFall)
-Mapbase uses radial fog and `$treeSway` from the Downfall repo, although that originally came from the Alien Swarm SDK.
-### [Half-Life 2: Community Edition](https://gitlab.com/RaraCerberus/HL2CE)
-Mapbase uses DKY's vortigaunt fix.
+
+We previously kept a list of all work borrowed from free source code articles or open-source repositories here. We now keep a more comprehensive and extremely strict version of this list in the README files of the Mapbase build and the Mapbase code repository.
+
+You can find the README on the repository here:
+https://github.com/mapbase-source/source-sdk-2013/blob/master/README
 
 ***
 ## Contributors
@@ -66,4 +61,6 @@ krassell's insight and suggestions helped shape Mapbase into what it is today. H
 ### reductor
 reductor created a custom implementation of VScript in Source 2013 for Mapbase, which is something that many have tried and failed to do for years across many different projects. Mapbase probably never would've gotten VScript without his work.
 ### Source Modding Community
-I met a lot of people on SMC that greatly helped with and influenced Mapbase. SMC also allowed it to have a dedicated mod channel.
+I met a lot of people on SMC that greatly helped with and influenced Mapbase in its early stages. SMC also allowed it to have a dedicated mod channel.
+### Map Labs
+In more recent times, Map Labs has helped Mapbase reach new communities and remain highly tied to its original target audience (Mapping competition entrants).
