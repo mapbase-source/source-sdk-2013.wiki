@@ -24,6 +24,8 @@ https://github.com/mapbase-source/source-sdk-2013/blob/master/README
    * Custom item crate models + allowed use of HL2:CE repo for minor fixes
 * **95Navigator**
    * Shader advice + allowed use of Insolence repo as a base for custom shaders and projected texture fixes
+* **samisalreadytaken**
+   * VScript additions and changes to fix a few issues and bring it more in-line with Valve's games
 * **OzxyBox**
    * Viewmodel hands implementation
 * **CrAzY**
