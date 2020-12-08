@@ -1,6 +1,11 @@
-This article is an overview for Mapbase's changes which could modify gameplay and/or how the game behaves. Unlike some of the graphical changes, almost all gameplay changes can be controlled by the level designer and are completely optional.
+This article is an overview for Mapbase's changes which could modify gameplay and/or how the game behaves.
 
-Most of Mapbase's gameplay changes are specific to Half-Life 2 and would not apply to other game types.
+For the most part, Mapbase is supposed to be "invisible" to players so it could maintain vanilla functionality and serve as a blank slate to work from without having to obligate to new gameplay brought on by "improvements". For Half-Life 2's gameplay, almost all of Mapbase's changes are optional and the ones which aren't are either bug fixes or are for rare scenarios. All of them are intended to serve at least one of these purposes:
+
+* Fixing issues which prevent certain map designs from working properly.
+* Providing more options for more diverse kinds of scenarios.
+
+Both of these reasons are vague, but they apply to everything.
 
 (mention dynamic interactions, metrocop grenades and companion energy balls, etc.)
 
