@@ -77,7 +77,7 @@ Mapbase adds support for `$treeSway`, a special feature introduced in Left 4 Dea
 ### L4D post-processing and DOF control
 ---
 <p align="center">
-<img src="https://cdn.discordapp.com/attachments/564491020344098827/781786958132936714/unknown.png" width="512"/>
+<img src="https://user-images.githubusercontent.com/19228257/108417164-3b416600-71f5-11eb-935e-3e2fea18337f.png" width="768"/>
 </p>
 
 Mapbase adds support for `postprocess_controller` and `env_dof_controller`, which include special post-processing effects introduced in Left 4 Dead. Mapbase used Momentum's public repo as a guide for porting the involved code from the Alien Swarm SDK.
