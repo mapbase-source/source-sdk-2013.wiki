@@ -37,8 +37,8 @@ The following differences are intentional:
 
 A few tutorials are available for using VScript in Mapbase.
 #### [[Using VScript as a HL2 mapper]]
-* [Basic I/O Tutorial](https://github.com/mapbase-source/source-sdk-2013/wiki/VScript-:-Basic-I:O-Tutorial)
-* [Basic Entity Code Tutorial](https://github.com/mapbase-source/source-sdk-2013/wiki/VScript-:-Basic-Entity-Code-Tutorial)
+* [Basic I/O Tutorial](https://github.com/mapbase-source/source-sdk-2013/wiki/VScript---Basic-I:O-Tutorial)
+* [Basic Entity Code Tutorial](https://github.com/mapbase-source/source-sdk-2013/wiki/VScript---Basic-Entity-Code-Tutorial)
 
 # Documentation
 
