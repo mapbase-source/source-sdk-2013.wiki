@@ -1,5 +1,7 @@
 First off, get the latest version by downloading [the latest build](https://www.moddb.com/mods/mapbase/downloads/mapbase-release-build). It should have three folders inside of a `.zip` archive.
 
+:information_source: NOTE: If you are wanting to have your mod contain the entirety of Mapbase so players do not need to download Mapbase separately please refer to [this page](Modding-with-Mapbase) before continuing to the [Using Mapbase in Hammer](Setting-up-Mapbase#Using-Mapbase-in-Hammer) section.
+
 # Installing Mapbase
 
 "Installing" Mapbase is basically just like any other Source mod, except there's three folders instead of one. To install Mapbase, follow these instructions:
