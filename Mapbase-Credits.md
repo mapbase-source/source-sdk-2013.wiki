@@ -1,4 +1,4 @@
-This is Mapbase's main credits page. A lit of all external work used in Mapbase can be found in the [README](https://github.com/mapbase-source/source-sdk-2013/blob/master/README).
+This is Mapbase's main credits page. A list of all external work used in Mapbase can be found in the [README](https://github.com/mapbase-source/source-sdk-2013/blob/master/README).
 ***
 
 ### Blixibon
@@ -48,6 +48,7 @@ https://github.com/mapbase-source/source-sdk-2013/blob/master/README
 * **alex_mmc**
 * **Niker107**
 * **WALLe PL**
+* **White_Red_Dragons**
 ***
 ## Pre-Release Code Reviewers
 * **Rara**
