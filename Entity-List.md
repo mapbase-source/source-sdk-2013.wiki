@@ -475,7 +475,6 @@ There is most likely some information missing or miscellaneous stuff left out, b
 | point_hurt             	| <!---Changed--> :twisted_rightwards_arrows:			| Now has "Damage Or" flags similar to trigger_hurt. You might want to see point_damageinfo as well.  			|
 | point_message             	| <!---Changed--> :twisted_rightwards_arrows:			| New SetMessage output that sets the point_message's text.  			|
 | point_message_localized             	| <!---New--> :eight_spoked_asterisk:			| A version of point_message that can use localized text and newlines. To be honest, I only made this because of the newlines, especially since this doesn't actually support Unicode.  			|
-| point_physics_control             	| <!---New--> :eight_spoked_asterisk:			| Allows for advanced physics control via shadow movement.  			|
 | point_playermoveconstraint             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | point_posecontroller             	| <!---Stock--> :heavy_minus_sign:			|   			|
 | point_projectile             	| <!---New--> :eight_spoked_asterisk:			| Fires entities as projectiles (e.g. crossbow_bolt) with a specific owner, velocity, damage, etc.  			|
