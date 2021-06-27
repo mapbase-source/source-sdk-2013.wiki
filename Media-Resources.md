@@ -1,4 +1,4 @@
-This article provides all of Mapbase's media resources used for reference or promotional purposes.
+This article provides all of Mapbase's media resources for reference, archival, and promotional purposes.
 
 # Icons and Logos
 
