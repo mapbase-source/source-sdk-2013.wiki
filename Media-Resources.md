@@ -12,6 +12,7 @@ The icons/logos in active use are listed and previewed below.
 <img src="https://i.imgur.com/5Fei6Kl.png" width="256" alt="Mapbase Logo"/>
 <img src="https://i.imgur.com/tXaMkte.png" width="256" alt="Mapbase Logo w/ text over"/>
 <img src="https://i.imgur.com/fd27W0Y.png" width="256" alt="Mapbase Logo w/ text below"/>
+<img src="https://i.imgur.com/u0KxOiP.png" width="256" alt="Mapbase Logo w/ text beside"/>
 </p>
 
 ## Discord
