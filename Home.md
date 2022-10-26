@@ -1,3 +1,25 @@
+
+
+<p align="center">
+    <img src="https://camo.githubusercontent.com/a77d5873fbaa48fa4595746418c79be793f38d3d2d2dd3441d56b3200712ed8b/68747470733a2f2f692e696d6775722e636f6d2f75304b784f69502e706e67" width="512"/>
+</p>
+<p align="center">
+    <a href="https://github.com/mapbase-source/source-sdk-2013/releases" alt="Releases">
+        <img src="https://img.shields.io/github/v/release/mapbase-source/source-sdk-2013?color=6f37de&logo=github" /></a>
+    <a href="https://github.com/mapbase-source/source-sdk-2013/actions" alt="Checks">
+        <img src="https://img.shields.io/github/checks-status/mapbase-source/source-sdk-2013/master?logo=github" /></a>
+</p>
+<p align="center">
+    <a href="https://discord.gg/nd8tXNg" alt="Discord">
+        <img src="https://img.shields.io/discord/548979532284297237?color=5865F2&label=Discord&logo=discord" /></a>
+    <a href="https://www.moddb.com/mods/mapbase" alt="ModDB">
+        <img src="https://img.shields.io/badge/Mapbase%20on-ModDB-red" /></a>
+    <a href="https://developer.valvesoftware.com/wiki/Mapbase" alt="VDC">
+        <img src="https://img.shields.io/badge/Mapbase%20on-VDC-F2A52B" /></a>
+</p>
+
+---
+
 This is the wiki for the Mapbase mod for Source 2013. It is based in our public GitHub repository. It's still a very, _very_ heavy work-in-progress and many pages are still incomplete or even outdated.
 
 If you can't find what you're looking for on this wiki, I recommend [joining our Discord server](https://discord.gg/nd8tXNg) and asking questions directly.
