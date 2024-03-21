@@ -1,7 +1,7 @@
 
 
 <p align="center">
-    <img src="https://camo.githubusercontent.com/a77d5873fbaa48fa4595746418c79be793f38d3d2d2dd3441d56b3200712ed8b/68747470733a2f2f692e696d6775722e636f6d2f75304b784f69502e706e67" width="512"/>
+    <img src="https://i.imgur.com/u0KxOiP.png" width="512"/>
 </p>
 <p align="center">
     <a href="https://github.com/mapbase-source/source-sdk-2013/releases" alt="Releases">
