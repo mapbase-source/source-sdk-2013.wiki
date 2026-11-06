@@ -1,4 +1,14 @@
+# <img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="32"/> NOTICE <img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="32"/>
 
+### This wiki has been replaced by the [Mapbase GitHub Pages site](https://mapbase-source.github.io/) and will no longer be maintained.
+
+### It will be retired once all of its content is available on the new site.
+
+---
+
+# <img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="32"/> NOTICE <img src="https://developer.valvesoftware.com/w/images/c/cb/Warning.png" width="32"/>
+
+---
 
 <p align="center">
     <img src="https://i.imgur.com/u0KxOiP.png" width="512"/>
